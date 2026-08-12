@@ -1,6 +1,5 @@
 package com.company.employee;
 
-
 public class Employee {
 
     private int id;
@@ -10,6 +9,22 @@ public class Employee {
     public Employee(int id, String name, String department) {
         this.id = id;
         this.name = name;
+        this.department = department;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public void updateDepartment(String department) {
         this.department = department;
     }
 
