@@ -1,0 +1,13 @@
+.classpath
+.project
+.settings/
+
+bin/
+*.class
+
+target/
+out/
+
+.DS_Store
+Thumbs.db
+
