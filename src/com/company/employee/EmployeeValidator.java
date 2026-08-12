@@ -20,9 +20,9 @@ public class EmployeeValidator {
             employee.getDepartment().trim().isEmpty()) {
 
             System.out.println("Invalid Department");
-            return false;
+            // return false;
         }
 
-        return true;
+       return false;
     }
 }

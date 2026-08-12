@@ -12,6 +12,8 @@ public class EmployeeSearch {
         } else {
 
             System.out.println("Employee Not Found");
+            System.out.println("Employee Not Found");
+            
         }
     }
 }
